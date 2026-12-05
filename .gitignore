@@ -2,18 +2,30 @@
 .venv/
 venv/
 env/
+ENV/
 
 # Секреты
 secretkeys.py
 .env
+*.env
 
 # Кэш
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 .ipynb_checkpoints/
 .pytest_cache/
 
 # Артефакты и данные
 *.pkl
+*.rar
+*.zip
+models/
 mlruns/
 data/
+
+# Системные файлы и IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
