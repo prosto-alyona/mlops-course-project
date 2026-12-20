@@ -1,0 +1,201 @@
+listing_id,neighbourhood_cleansed,room_type,accommodates,predicted_price
+1001,Westminster,Private room,4,163.67
+1002,Hackney,Private room,5,170.01
+1003,Hackney,Entire home/apt,5,152.07
+1004,Kensington and Chelsea,Shared room,1,71.11
+1005,Kensington and Chelsea,Private room,5,47.49
+1006,Tower Hamlets,Private room,4,137.61
+1007,Westminster,Entire home/apt,2,108.6
+1008,Hackney,Entire home/apt,4,165.13
+1009,Camden,Entire home/apt,6,184.17
+1010,Westminster,Private room,6,142.91
+1011,Kensington and Chelsea,Entire home/apt,6,189.06
+1012,Tower Hamlets,Entire home/apt,3,148.88
+1013,Hackney,Entire home/apt,5,170.46
+1014,Hackney,Entire home/apt,3,97.8
+1015,Hackney,Entire home/apt,5,123.86
+1016,Hackney,Private room,4,146.72
+1017,Kensington and Chelsea,Private room,2,194.27
+1018,Westminster,Private room,2,112.48
+1019,Tower Hamlets,Entire home/apt,1,169.78
+1020,Kensington and Chelsea,Private room,1,119.15
+1021,Kensington and Chelsea,Entire home/apt,3,127.37
+1022,Camden,Private room,3,195.06
+1023,Westminster,Entire home/apt,1,54.77
+1024,Tower Hamlets,Entire home/apt,3,74.93
+1025,Hackney,Entire home/apt,4,68.92
+1026,Hackney,Entire home/apt,2,46.99
+1027,Kensington and Chelsea,Entire home/apt,3,98.97
+1028,Tower Hamlets,Entire home/apt,3,188.15
+1029,Kensington and Chelsea,Entire home/apt,4,118.13
+1030,Kensington and Chelsea,Entire home/apt,3,146.79
+1031,Kensington and Chelsea,Entire home/apt,5,219.24
+1032,Camden,Private room,2,244.07
+1033,Westminster,Entire home/apt,3,130.18
+1034,Kensington and Chelsea,Entire home/apt,3,246.93
+1035,Tower Hamlets,Entire home/apt,2,139.97
+1036,Westminster,Entire home/apt,5,92.13
+1037,Tower Hamlets,Shared room,2,102.77
+1038,Tower Hamlets,Entire home/apt,2,68.98
+1039,Camden,Private room,5,90.05
+1040,Hackney,Entire home/apt,6,114.31
+1041,Westminster,Entire home/apt,5,192.79
+1042,Hackney,Entire home/apt,6,291.3
+1043,Hackney,Private room,6,72.1
+1044,Camden,Entire home/apt,3,160.26
+1045,Westminster,Entire home/apt,5,84.08
+1046,Tower Hamlets,Entire home/apt,2,166.27
+1047,Kensington and Chelsea,Entire home/apt,3,126.6
+1048,Tower Hamlets,Entire home/apt,4,58.91
+1049,Hackney,Entire home/apt,6,203.92
+1050,Hackney,Entire home/apt,6,102.28
+1051,Hackney,Private room,3,105.61
+1052,Westminster,Private room,4,82.98
+1053,Camden,Entire home/apt,2,100.04
+1054,Kensington and Chelsea,Entire home/apt,5,162.8
+1055,Kensington and Chelsea,Entire home/apt,4,123.33
+1056,Westminster,Private room,4,155.69
+1057,Kensington and Chelsea,Entire home/apt,5,158.04
+1058,Westminster,Private room,4,243.3
+1059,Hackney,Private room,1,115.09
+1060,Hackney,Private room,2,69.09
+1061,Tower Hamlets,Entire home/apt,2,217.08
+1062,Hackney,Private room,5,115.68
+1063,Camden,Entire home/apt,1,221.75
+1064,Tower Hamlets,Entire home/apt,2,159.58
+1065,Kensington and Chelsea,Entire home/apt,4,126.59
+1066,Camden,Entire home/apt,5,157.11
+1067,Tower Hamlets,Private room,4,323.1
+1068,Camden,Private room,6,341.94
+1069,Westminster,Entire home/apt,6,138.55
+1070,Kensington and Chelsea,Shared room,1,144.33
+1071,Hackney,Entire home/apt,6,217.96
+1072,Westminster,Entire home/apt,4,91.79
+1073,Kensington and Chelsea,Entire home/apt,4,156.0
+1074,Westminster,Private room,1,132.74
+1075,Hackney,Entire home/apt,4,154.66
+1076,Kensington and Chelsea,Entire home/apt,5,92.29
+1077,Camden,Entire home/apt,4,65.67
+1078,Camden,Shared room,1,52.83
+1079,Kensington and Chelsea,Private room,4,81.22
+1080,Hackney,Private room,6,109.25
+1081,Tower Hamlets,Private room,5,117.69
+1082,Kensington and Chelsea,Private room,1,321.1
+1083,Westminster,Entire home/apt,6,220.9
+1084,Tower Hamlets,Entire home/apt,6,87.1
+1085,Hackney,Private room,2,157.04
+1086,Hackney,Private room,5,111.81
+1087,Westminster,Entire home/apt,3,118.16
+1088,Camden,Entire home/apt,4,145.97
+1089,Hackney,Private room,3,177.44
+1090,Tower Hamlets,Entire home/apt,5,115.28
+1091,Kensington and Chelsea,Private room,6,216.75
+1092,Tower Hamlets,Entire home/apt,5,80.33
+1093,Tower Hamlets,Entire home/apt,6,134.67
+1094,Camden,Private room,6,432.23
+1095,Tower Hamlets,Entire home/apt,1,148.47
+1096,Camden,Entire home/apt,2,255.94
+1097,Camden,Entire home/apt,5,139.94
+1098,Hackney,Private room,4,174.4
+1099,Hackney,Entire home/apt,1,130.9
+1100,Westminster,Entire home/apt,1,124.38
+1101,Tower Hamlets,Private room,4,94.56
+1102,Westminster,Shared room,4,162.98
+1103,Tower Hamlets,Entire home/apt,2,91.54
+1104,Westminster,Entire home/apt,2,181.18
+1105,Hackney,Entire home/apt,1,218.85
+1106,Hackney,Entire home/apt,4,158.37
+1107,Hackney,Entire home/apt,1,118.06
+1108,Hackney,Private room,4,164.73
+1109,Kensington and Chelsea,Entire home/apt,3,116.87
+1110,Hackney,Entire home/apt,3,204.59
+1111,Camden,Private room,5,58.9
+1112,Hackney,Entire home/apt,4,115.47
+1113,Kensington and Chelsea,Entire home/apt,5,54.82
+1114,Kensington and Chelsea,Private room,5,68.53
+1115,Kensington and Chelsea,Private room,6,248.08
+1116,Kensington and Chelsea,Private room,5,200.91
+1117,Westminster,Entire home/apt,4,97.15
+1118,Westminster,Entire home/apt,3,68.3
+1119,Camden,Private room,2,35.37
+1120,Westminster,Entire home/apt,4,105.15
+1121,Kensington and Chelsea,Entire home/apt,1,399.09
+1122,Hackney,Entire home/apt,6,163.32
+1123,Hackney,Private room,6,104.4
+1124,Kensington and Chelsea,Shared room,1,165.55
+1125,Tower Hamlets,Entire home/apt,5,66.52
+1126,Kensington and Chelsea,Private room,1,117.47
+1127,Westminster,Entire home/apt,5,140.44
+1128,Hackney,Entire home/apt,1,129.19
+1129,Kensington and Chelsea,Private room,3,191.69
+1130,Hackney,Entire home/apt,4,156.82
+1131,Kensington and Chelsea,Entire home/apt,5,181.41
+1132,Kensington and Chelsea,Entire home/apt,3,98.52
+1133,Westminster,Shared room,6,201.14
+1134,Kensington and Chelsea,Entire home/apt,5,279.51
+1135,Hackney,Private room,2,86.78
+1136,Camden,Private room,5,90.07
+1137,Hackney,Entire home/apt,5,244.96
+1138,Westminster,Private room,3,123.21
+1139,Camden,Entire home/apt,5,252.58
+1140,Kensington and Chelsea,Entire home/apt,6,110.04
+1141,Tower Hamlets,Private room,5,258.47
+1142,Camden,Private room,5,142.48
+1143,Camden,Entire home/apt,4,150.84
+1144,Kensington and Chelsea,Entire home/apt,2,271.54
+1145,Tower Hamlets,Private room,5,114.11
+1146,Tower Hamlets,Private room,3,87.93
+1147,Westminster,Private room,4,109.74
+1148,Camden,Entire home/apt,2,164.61
+1149,Tower Hamlets,Entire home/apt,2,66.38
+1150,Westminster,Entire home/apt,1,178.91
+1151,Tower Hamlets,Private room,6,105.38
+1152,Camden,Private room,1,225.09
+1153,Tower Hamlets,Entire home/apt,1,45.72
+1154,Camden,Entire home/apt,6,94.26
+1155,Kensington and Chelsea,Entire home/apt,4,62.87
+1156,Hackney,Private room,3,92.59
+1157,Westminster,Private room,5,150.12
+1158,Kensington and Chelsea,Entire home/apt,3,123.88
+1159,Kensington and Chelsea,Entire home/apt,1,119.82
+1160,Hackney,Entire home/apt,5,125.01
+1161,Tower Hamlets,Entire home/apt,2,147.16
+1162,Hackney,Private room,4,85.3
+1163,Kensington and Chelsea,Entire home/apt,6,184.58
+1164,Kensington and Chelsea,Entire home/apt,6,180.95
+1165,Kensington and Chelsea,Private room,3,159.7
+1166,Tower Hamlets,Entire home/apt,5,172.51
+1167,Camden,Entire home/apt,4,153.45
+1168,Westminster,Entire home/apt,3,335.55
+1169,Camden,Entire home/apt,1,129.13
+1170,Westminster,Entire home/apt,3,116.96
+1171,Westminster,Entire home/apt,4,95.67
+1172,Westminster,Entire home/apt,6,84.39
+1173,Hackney,Entire home/apt,1,76.71
+1174,Hackney,Entire home/apt,5,90.02
+1175,Hackney,Private room,6,130.09
+1176,Kensington and Chelsea,Entire home/apt,6,156.09
+1177,Hackney,Entire home/apt,3,137.42
+1178,Westminster,Entire home/apt,1,95.16
+1179,Tower Hamlets,Private room,2,201.36
+1180,Kensington and Chelsea,Private room,6,187.3
+1181,Tower Hamlets,Entire home/apt,6,124.98
+1182,Westminster,Entire home/apt,4,100.1
+1183,Kensington and Chelsea,Entire home/apt,1,171.88
+1184,Hackney,Entire home/apt,1,146.14
+1185,Kensington and Chelsea,Entire home/apt,3,69.99
+1186,Kensington and Chelsea,Entire home/apt,4,130.24
+1187,Westminster,Entire home/apt,1,151.1
+1188,Camden,Entire home/apt,5,89.58
+1189,Camden,Entire home/apt,4,146.27
+1190,Camden,Entire home/apt,1,69.78
+1191,Hackney,Private room,1,245.01
+1192,Hackney,Entire home/apt,3,235.47
+1193,Hackney,Private room,5,119.87
+1194,Camden,Entire home/apt,5,158.15
+1195,Tower Hamlets,Private room,3,45.4
+1196,Westminster,Private room,2,79.81
+1197,Camden,Shared room,6,117.66
+1198,Westminster,Private room,3,82.89
+1199,Camden,Private room,2,185.21
+1200,Tower Hamlets,Private room,3,329.9
