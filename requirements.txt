@@ -11,3 +11,7 @@ mlflow
 pytest
 
 httpx
+
+streamlit
+
+matplotlib

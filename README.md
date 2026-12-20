@@ -96,3 +96,28 @@ python -m pip install -r requirements.txt
 1. Задайте переменные окружения KEY_ID и ACCESS_KEY (или добавьте их в раздел «Секреты» в Google Colab).
 2. Последовательно выполните ячейки в ноутбуке 01_training.ipynb для проверки чтения данных из S3 и базового обучения.
 3. Выполните ноутбук 02_pipeline.ipynb для обучения финального Pipeline, сохранения его в model.pkl и проверки инференса без повторного обучения.
+
+## Homework 2: MLOps Lifecycle Extensions
+
+### 1. Experiment Tracking with MLflow (`03_mlflow.ipynb`)
+- Reuses modular training functions from `src/train.py`.
+- Logs hyperparameters, validation metrics (`MAE`, `R2`), and trained `sklearn.pipeline.Pipeline` artifacts across multiple runs.
+- Displays run comparison table via `mlflow.search_runs()`.
+
+### 2. Automated Testing (`tests/`)
+- Unit tests for dataset preprocessing and pipeline training (`tests/test_train.py`).
+- API endpoint tests for `/health` and `/predict` using FastAPI `TestClient` (`tests/test_api.py`).
+- Run locally:
+  ```bash
+  python -m pytest -v
+  ```
+
+### 3. Continuous Integration (`.github/workflows/ci.yml`)
+- Automatically installs dependencies and runs `python -m pytest -v` on every `push` and `pull_request` to `main`.
+
+### 4. Inference Analysis UI (`app.py`)
+- Interactive Streamlit dashboard for comparing baseline and new prediction CSV batches (summary statistics, overlaid histogram, boxplot, and breakdown by `room_type`).
+- Run locally:
+  ```bash
+  streamlit run app.py
+  ```
