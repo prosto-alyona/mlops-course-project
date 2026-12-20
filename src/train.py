@@ -13,6 +13,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
+
 def get_s3_client():
     key_id = os.getenv("KEY_ID")
     access_key = os.getenv("ACCESS_KEY")
@@ -30,6 +31,7 @@ def get_s3_client():
         region_name=region_name,
     )
 
+
 def read_data(bucket: str, key: str, local_path: Path | None = None) -> pd.DataFrame:
     try:
         s3 = get_s3_client()
@@ -37,10 +39,11 @@ def read_data(bucket: str, key: str, local_path: Path | None = None) -> pd.DataF
         print(f"Данные успешно загружены из s3://{bucket}/{key}")
         return pd.read_csv(response["Body"])
     except (BotoCoreError, ClientError, OSError, ValueError) as e:
-        if local_path is None or not local_path.exists():
+        if local_path is None or not Path(local_path).exists():
             raise e
         print(f"Ошибка S3 ({type(e).__name__}). Переход к локальному файлу {local_path}...")
         return pd.read_csv(local_path)
+
 
 def prepare_dataset(df: pd.DataFrame):
     q_99 = df["price"].quantile(0.99)
@@ -50,7 +53,8 @@ def prepare_dataset(df: pd.DataFrame):
     X = df_filtered.drop(columns=["price", "snapshot_date", "listing_id"], errors="ignore")
     return train_test_split(X, y, test_size=0.2, random_state=42)
 
-def build_pipeline(X: pd.DataFrame) -> Pipeline:
+
+def build_pipeline(X: pd.DataFrame, **model_params) -> Pipeline:
     numeric_features = X.select_dtypes(include=["number"]).columns.tolist()
     categorical_features = X.select_dtypes(include=["object", "category"]).columns.tolist()
 
@@ -75,12 +79,14 @@ def build_pipeline(X: pd.DataFrame) -> Pipeline:
         ]
     )
 
+    params = {"random_state": 42, "n_estimators": 100, **model_params}
     return Pipeline(
         steps=[
             ("preprocessor", preprocessor),
-            ("model", RandomForestRegressor(random_state=42, n_estimators=100)),
+            ("model", RandomForestRegressor(**params)),
         ]
     )
+
 
 def main():
     s3_bucket = os.getenv("S3_BUCKET", "mlops26-course-bucket")
@@ -107,6 +113,7 @@ def main():
     with open(model_path, "wb") as f:
         pickle.dump(pipeline, f)
     print(f"Модель успешно сохранена в {model_path}")
+
 
 if __name__ == "__main__":
     main()
