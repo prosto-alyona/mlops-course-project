@@ -97,27 +97,27 @@ python -m pip install -r requirements.txt
 2. Последовательно выполните ячейки в ноутбуке 01_training.ipynb для проверки чтения данных из S3 и базового обучения.
 3. Выполните ноутбук 02_pipeline.ipynb для обучения финального Pipeline, сохранения его в model.pkl и проверки инференса без повторного обучения.
 
-## Homework 2: MLOps Lifecycle Extensions
+## Домашнее задание 2: Расширение MLOps-пайплайна
 
-### 1. Experiment Tracking with MLflow (`03_mlflow.ipynb`)
-- Reuses modular training functions from `src/train.py`.
-- Logs hyperparameters, validation metrics (`MAE`, `R2`), and trained `sklearn.pipeline.Pipeline` artifacts across multiple runs.
-- Displays run comparison table via `mlflow.search_runs()`.
+### 1. Трекинг экспериментов в MLflow (`03_mlflow.ipynb`)
+- Переиспользует модульные функции обучения из `src/train.py`.
+- Логирует гиперпараметры, метрики качества (`MAE`, `R2`) и обученные артефакты `sklearn.pipeline.Pipeline` для нескольких запусков.
+- Выводит сводную таблицу сравнения запусков с помощью `mlflow.search_runs()`.
 
-### 2. Automated Testing (`tests/`)
-- Unit tests for dataset preprocessing and pipeline training (`tests/test_train.py`).
-- API endpoint tests for `/health` and `/predict` using FastAPI `TestClient` (`tests/test_api.py`).
-- Run locally:
+### 2. Автоматическое тестирование (`tests/`)
+- Юнит-тесты для предобработки данных и обучения пайплайна (`tests/test_train.py`).
+- Тесты API-эндпоинтов `/health` и `/predict` с использованием FastAPI `TestClient` (`tests/test_api.py`).
+- Локальный запуск:
   ```bash
   python -m pytest -v
   ```
 
 ### 3. Continuous Integration (`.github/workflows/ci.yml`)
-- Automatically installs dependencies and runs `python -m pytest -v` on every `push` and `pull_request` to `main`.
+- Автоматически устанавливает зависимости и запускает `python -m pytest -v` при каждом `push` и `pull_request` в ветку `main`.
 
-### 4. Inference Analysis UI (`app.py`)
-- Interactive Streamlit dashboard for comparing baseline and new prediction CSV batches (summary statistics, overlaid histogram, boxplot, and breakdown by `room_type`).
-- Run locally:
+### 4. Интерфейс анализа предсказаний на Streamlit (`app.py`)
+- Интерактивный дашборд для сравнения базовой и новой выборок предсказаний из CSV (сводные статистики, наложенная гистограмма распределений, boxplot и сравнение по типу жилья `room_type`).
+- Локальный запуск:
   ```bash
   streamlit run app.py
   ```
