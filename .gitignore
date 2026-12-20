@@ -29,3 +29,5 @@ data/
 Thumbs.db
 .vscode/
 .idea/
+
+mlruns/
